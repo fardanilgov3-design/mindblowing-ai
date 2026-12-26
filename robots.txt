@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fardanilgov3-design.github.io/mindblowing-ai/sitemap.xml
